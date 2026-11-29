@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Das steht links in der Zeile breakfast.
         explanation: In der Zeile lunch steht a packed lunch at school.
-        links:
-          - title: Lernlandkarte Englisch · Alltag in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/alltag-uk/
       - type: text
         text: "**Das kannst du danach:** Du sagst, was bei Ellie und bei dir gleich und was anders ist, und schreibst einen kurzen Vergleich."
   - type: section
@@ -80,9 +77,6 @@ blocks:
           - { left: "Ellie has a room in the house,", right: and Peter has a room too. }
           - { left: "Peter goes to bed at eight,", right: but Ellie goes to bed at nine. }
         explanation: Jede Satzhälfte nennt dasselbe Thema, bei but folgt etwas anderes, bei and etwas Gleiches.
-        links:
-          - title: Lernlandkarte Englisch · Alltag in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/alltag-uk/
       - type: language-task
         id: alltag-uk-verbinden
         languages: { source: de, target: en }
@@ -140,9 +134,6 @@ blocks:
             correct: false
             info: "Auch hier steht „alle“. Schreibe lieber many oder often."
         explanation: Sprich über Ellie und die Parkers oder sage many oder often, nicht über alle.
-        links:
-          - title: Lernlandkarte Englisch · Alltag in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/alltag-uk/
       - type: language-task
         id: alltag-uk-hoeren
         languages: { source: de, target: en }

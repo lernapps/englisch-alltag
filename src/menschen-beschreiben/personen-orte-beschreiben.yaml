@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Ein Sofa gibt es auf dem Bild nicht.
         explanation: "Klein, mit Bett und Schreibtisch: My room is small. There is a bed and a desk."
-        links:
-          - title: Lernlandkarte Englisch · Personen und Orte beschreiben
-            url: https://lernapps.net/apps/map/englisch/c/personen-orte-beschreiben/
       - type: text
         text: "**Das kannst du danach:** Du schreibst über eine Person oder einen Ort einen kurzen Text, in dem die Sätze in der richtigen Reihenfolge stehen."
   - type: section
@@ -94,9 +91,6 @@ blocks:
           - { left: "Ort · Wie ist es?", right: "It is small but nice." }
           - { left: "Ort · Was gibt es?", right: "There is a bag under my bed." }
         explanation: Wer ist die Person, wie sieht sie aus, wie ist sie. Beim Ort kommt erst das Wo, dann das Wie, dann das, was es dort gibt.
-        links:
-          - title: Lernlandkarte Englisch · Personen und Orte beschreiben
-            url: https://lernapps.net/apps/map/englisch/c/personen-orte-beschreiben/
       - type: ordering
         id: personen-orte-beschreiben-reihenfolge
         text: Sophies Text über ihr Zimmer ist durcheinander. Bringe die Sätze in die richtige Reihenfolge.
@@ -106,9 +100,6 @@ blocks:
           - There is a bed and a desk.
           - "There is a wardrobe, but there is no TV."
         explanation: Erst das Wo (This is my room), dann das Wie (It is small), dann was es gibt.
-        links:
-          - title: Lernlandkarte Englisch · Personen und Orte beschreiben
-            url: https://lernapps.net/apps/map/englisch/c/personen-orte-beschreiben/
       - type: language-task
         id: personen-orte-beschreiben-luecken
         languages: { source: de, target: en }

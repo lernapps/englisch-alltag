@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: So heißen die Menschen, an die die Karte geht. Ein Gruß ist das nicht.
         explanation: Am Ende steht der Gruß mit dem Namen der Schreiberin.
-        links:
-          - title: Lernlandkarte Englisch · E-Mail, Brief und Postkarte
-            url: https://lernapps.net/apps/map/englisch/c/email-postkarte/
       - type: text
         text: "**Das kannst du danach:** Du schreibst eine Postkarte oder E-Mail mit passender Anrede und passendem Gruß."
   - type: section
@@ -169,9 +166,6 @@ blocks:
             correct: false
             info: Das ist der Gruß am Ende.
         explanation: Der Betreff nennt kurz das Thema.
-        links:
-          - title: Lernlandkarte Englisch · E-Mail, Brief und Postkarte
-            url: https://lernapps.net/apps/map/englisch/c/email-postkarte/
       - type: language-task
         id: email-postkarte-hoeren
         languages: { source: de, target: en }

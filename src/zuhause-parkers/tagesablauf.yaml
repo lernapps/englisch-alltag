@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Die Hausaufgaben stehen erst bei 4:30.
         explanation: Um 8:15 geht Ellie zur Schule, also go to school.
-        links:
-          - title: Lernlandkarte Englisch · Simple present
-            url: https://lernapps.net/apps/map/englisch/c/simple-present/
       - type: text
         text: "**Das kannst du danach:** Du beschreibst deinen Tag mit Uhrzeit und Tageszeit."
   - type: section
@@ -76,9 +73,6 @@ blocks:
           - Ellie has tea at six o'clock.
           - Ellie plays a game at seven o'clock.
         explanation: "Die Uhrzeit sagt die Reihenfolge: half past three, half past four, six o'clock, seven o'clock."
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen der Zeit
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-zeit/
       - type: single-choice
         id: tagesablauf-abend
         text: "Wähle die richtige Form: Amir does his homework ___ the afternoon."
@@ -93,9 +87,6 @@ blocks:
             correct: false
             info: on steht bei Tagen (on Monday), nicht bei der Tageszeit.
         explanation: "in the morning, in the afternoon, in the evening: die Tageszeit sagst du mit in."
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen der Zeit
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-zeit/
       - type: language-task
         id: tagesablauf-zeit
         languages: { source: de, target: en }

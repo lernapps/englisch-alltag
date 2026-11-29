@@ -36,9 +36,6 @@ blocks:
             correct: false
             info: Im Bad sind Badewanne, Toilette und Waschbecken.
         explanation: "Das Sofa steht im Wohnzimmer."
-        links:
-          - title: Lernlandkarte Englisch · There is und there are
-            url: https://lernapps.net/apps/map/englisch/c/there-is-are/
       - type: text
         text: "**Das kannst du danach:** Du nennst Räume und Möbel auf Englisch und sagst, was es in deinem Zuhause gibt und wo es steht."
   - type: section
@@ -87,9 +84,6 @@ blocks:
           - { left: wardrobe, right: in the bedroom }
           - { left: bench, right: in the garden }
         explanation: Jedes Möbelstück gehört in den Raum, in dem man es braucht.
-        links:
-          - title: Lernlandkarte Englisch · There is und there are
-            url: https://lernapps.net/apps/map/englisch/c/there-is-are/
       - type: single-choice
         id: wohnen-auf
         text: "Das Buch liegt auf dem Sofa. Wähle: The book is ___ the sofa."
@@ -104,9 +98,6 @@ blocks:
             correct: false
             info: under heißt unter. Das Buch liegt aber oben.
         explanation: Was oben auf etwas liegt, liegt on.
-        links:
-          - title: Lernlandkarte Englisch · Präpositionen des Ortes
-            url: https://lernapps.net/apps/map/englisch/c/praepositionen-ort/
       - type: language-task
         id: wohnen-there
         languages: { source: de, target: en }

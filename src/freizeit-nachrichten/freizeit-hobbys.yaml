@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Sophie liest am Mittwoch. Fußball steht nicht in ihrer Zeile.
         explanation: Zeile von Amir, Spalte Wednesday.
-        links:
-          - title: Lernlandkarte Englisch · Hobbys, Haustiere und Freizeit
-            url: https://lernapps.net/apps/map/englisch/c/freizeit-hobbys/
       - type: text
         text: "**Das kannst du danach:** Du sagst, was du gern machst, welche Haustiere du hast und was du am Wochenende tust."
   - type: section
@@ -76,9 +73,6 @@ blocks:
           - { left: Es kann fliegen und sprechen lernen., right: a parrot }
           - { left: Es läuft nachts in seinem Rad., right: a hamster }
         explanation: Jedes Tier passt zu seiner Eigenschaft.
-        links:
-          - title: Lernlandkarte Englisch · Hobbys, Haustiere und Freizeit
-            url: https://lernapps.net/apps/map/englisch/c/freizeit-hobbys/
       - type: language-task
         id: freizeit-hobbys-schreiben
         languages: { source: de, target: en }

@@ -36,9 +36,6 @@ blocks:
             correct: false
             info: Ein dad ist ein Vater, kein Kind.
         explanation: "Dieselben Eltern, ein Junge: brother."
-        links:
-          - title: Lernlandkarte Englisch · Familie und Personenbeschreibung
-            url: https://lernapps.net/apps/map/englisch/c/familie-personen/
       - type: text
         text: "**Das kannst du danach:** Du nennst die Menschen in einer Familie auf Englisch und sagst, wie sie aussehen und wie sie sind."
   - type: section
@@ -101,9 +98,6 @@ blocks:
           - { left: Ellie, right: Peter’s sister }
           - { left: Grandma Parker, right: Peter’s grandma }
         explanation: Ellie hat dieselben Eltern wie Peter und ist ein Mädchen, also seine sister. Peter’s brother gibt es hier nicht, Peter ist selbst der Junge.
-        links:
-          - title: Lernlandkarte Englisch · Familie und Personenbeschreibung
-            url: https://lernapps.net/apps/map/englisch/c/familie-personen/
       - type: single-choice
         id: familie-personen-haare
         text: "Wähle die richtige Form: Mr Parker ___ short brown hair."
@@ -118,9 +112,6 @@ blocks:
             correct: false
             info: is sagt, wie jemand ist. Haare hat man.
         explanation: "Haare hat man: has got."
-        links:
-          - title: Lernlandkarte Englisch · Have got und has got
-            url: https://lernapps.net/apps/map/englisch/c/have-got/
       - type: language-task
         id: familie-personen-zugehoerig
         languages: { source: de, target: en }
