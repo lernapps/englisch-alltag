@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Ein Gefühl hat man nicht, man fühlt es (I feel) oder ist es (I am).
         explanation: "I feel angry: I feel und dann das Gefühlswort."
-        links:
-          - title: Lernlandkarte Englisch · Gefühle und Freundschaft
-            url: https://lernapps.net/apps/map/englisch/c/gefuehle-freundschaft/
       - type: text
         text: "**Das kannst du danach:** Du sagst, wie du dich fühlst, sprichst über Freunde und sagst bei Streit, was hilft."
   - type: section
@@ -85,9 +82,6 @@ blocks:
           - { left: "Du hast das Spiel gewonnen.", right: happy }
           - { left: "Nichts macht dir Spaß, und die Zeit vergeht nur langsam.", right: bored }
         explanation: "sad ist traurig, angry wütend, tired müde, happy fröhlich und bored gelangweilt."
-        links:
-          - title: Lernlandkarte Englisch · Gefühle und Freundschaft
-            url: https://lernapps.net/apps/map/englisch/c/gefuehle-freundschaft/
       - type: single-choice
         id: gefuehle-freundschaft-helfen
         text: Beim Ziehen geht die Schachtel kaputt. Was sagt Peter zu Amir?
@@ -102,9 +96,6 @@ blocks:
             correct: false
             info: Das sagt man, wenn der Streit schon vorbei ist, nicht am Anfang.
         explanation: "Wer etwas falsch gemacht hat, sagt I'm sorry. Let's be friends kommt erst, wenn alles wieder gut ist."
-        links:
-          - title: Lernlandkarte Englisch · Gefühle und Freundschaft
-            url: https://lernapps.net/apps/map/englisch/c/gefuehle-freundschaft/
       - type: ordering
         id: gefuehle-freundschaft-gespraech
         text: Beide haben gezogen. Ellie hilft Amir und Peter. Bringe das Gespräch in die richtige Reihenfolge.
@@ -114,9 +105,6 @@ blocks:
           - "Peter: I'm sorry, too, Amir."
           - "Ellie: Good! Let's be friends."
         explanation: Erst sagt Ellie Stopp. Dann entschuldigt sich erst Amir, dann Peter (too heißt auch). Zuletzt ist der Streit vorbei.
-        links:
-          - title: Lernlandkarte Englisch · Gefühle und Freundschaft
-            url: https://lernapps.net/apps/map/englisch/c/gefuehle-freundschaft/
       - type: language-task
         id: gefuehle-freundschaft-satz
         languages: { source: de, target: en }

@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: "Das wäre What time is it?"
         explanation: "What’s the matter? heißt: Was ist los? Was fehlt dir?"
-        links:
-          - title: Lernlandkarte Englisch · Gesundheit
-            url: https://lernapps.net/apps/map/englisch/c/gesundheit/
       - type: text
         text: "**Das kannst du danach:** Du nennst Körperteile und kleine Beschwerden und sagst beim Arzt oder in der Apotheke, was dir fehlt."
   - type: section
@@ -127,9 +124,6 @@ blocks:
           - { left: Dein Bein tut weh., right: "My leg hurts." }
           - { left: Du bist erkältet., right: "I've got a cold." }
         explanation: "Mit I’ve got … nennst du die Beschwerde, mit hurts sagst du, welches Teil wehtut."
-        links:
-          - title: Lernlandkarte Englisch · Gesundheit
-            url: https://lernapps.net/apps/map/englisch/c/gesundheit/
       - type: single-choice
         id: gesundheit-artikel
         text: "Peter sagt: „Ich habe Kopfschmerzen.“ Welcher Satz ist richtig?"
@@ -144,9 +138,6 @@ blocks:
             correct: false
             info: "hurts ist ein Verb. Entweder My head hurts oder I've got a headache."
         explanation: "I've got a headache. Bei headache und stomachache steht a."
-        links:
-          - title: Lernlandkarte Englisch · Gesundheit
-            url: https://lernapps.net/apps/map/englisch/c/gesundheit/
       - type: language-task
         id: gesundheit-satz
         languages: { source: de, target: en }

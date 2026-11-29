@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: dinner ist eine Hauptmahlzeit, oft am Abend. Müsli und Toast gehören nicht dazu.
         explanation: Müsli, Toast mit Marmelade und Saft sind ein Frühstück, also breakfast.
-        links:
-          - title: Lernlandkarte Englisch · Essen und Trinken
-            url: https://lernapps.net/apps/map/englisch/c/essen-trinken/
       - type: text
         text: "**Das kannst du danach:** Du nennst Mahlzeiten, Lebensmittel und Getränke und sagst, was du gern isst und was nicht."
   - type: section
@@ -76,17 +73,11 @@ blocks:
           - { left: snack, right: a banana }
         distractors: [cereal with milk]
         explanation: Cereal with milk bleibt übrig, denn es ist ein Frühstück und keine der drei Mahlzeiten hier.
-        links:
-          - title: Lernlandkarte Englisch · Essen und Trinken
-            url: https://lernapps.net/apps/map/englisch/c/essen-trinken/
       - type: true-false
         id: essen-trinken-tea
         text: "Bei den Parkers ist mit tea nur das Getränk gemeint."
         answer: false
         explanation: "Bei den Parkers heißt tea auch die Abendmahlzeit um sechs Uhr. Ob es ein Getränk oder eine Mahlzeit ist, erkennst du am Satz."
-        links:
-          - title: Lernlandkarte Englisch · Essen und Trinken
-            url: https://lernapps.net/apps/map/englisch/c/essen-trinken/
       - type: language-task
         id: essen-trinken-gern
         languages: { source: de, target: en }

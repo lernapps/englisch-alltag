@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Um fünf steht nichts auf der Karte.
         explanation: from three to six heißt von drei bis sechs.
-        links:
-          - title: Lernlandkarte Englisch · Kurznachricht und Einladung
-            url: https://lernapps.net/apps/map/englisch/c/kurznachricht/
       - type: text
         text: "**Das kannst du danach:** Du schreibst eine Einladung, sagst zu oder ab und schreibst eine kurze Nachricht."
   - type: section
@@ -74,9 +71,6 @@ blocks:
           - Can you come? Please tell me.
           - "See you soon, Peter"
         explanation: "Anrede, was, wann, wo, Antwort, Gruß mit Namen: So ist der Bauplan geordnet."
-        links:
-          - title: Lernlandkarte Englisch · Kurznachricht und Einladung
-            url: https://lernapps.net/apps/map/englisch/c/kurznachricht/
       - type: language-task
         id: kurznachricht-antwort
         languages: { source: de, target: en }
